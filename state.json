@@ -1,0 +1,16 @@
+{
+  "next_id": 2,
+  "link_sets": {
+    "1": {
+      "links_num": 1,
+      "links": [
+        "yandex.ru",
+        "malformedlink.gg"
+      ],
+      "status": {
+        "malformedlink.gg": "not available",
+        "yandex.ru": "available"
+      }
+    }
+  }
+}
